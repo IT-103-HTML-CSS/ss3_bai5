@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="www.sever.com" method="post">
+  <table>
+    <tr>
+      <td><label for="name">Họ và tên:</label></td>
+      <td><input type="text" name="name" id="name" placeholder="Nhập họ và tên" required></td>
+    </tr>
+
+    <tr>
+      <td><label for="email">Email:</label></td>
+      <td><input type="email" name="email" id="email" placeholder="nhập email có @" required></td>
+    </tr>
+
+    <tr>
+      <td><label for="ngaysinh" >Ngày sinh:</label></td>
+      <td><input type="date" name="ngaysinh" id="ngaysinh" max="2025-12-25" min="1900-01-01" required></td>
+    </tr>
+
+    <tr>
+      <td>Giới tính:</td>
+      <td>
+        <input type="radio" name="sex" id="nam" value="Nam" required>
+        <label for="nam">Nam</label>
+
+        <input type="radio" name="sex" id="nu" value="Nữ">
+        <label for="nu">Nữ</label>
+
+        <input type="radio" name="sex" id="khac" value="Khác">
+        <label for="khac">Khác</label>
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="tel">Số điện thoại:</label></td>
+      <td><input type="tel" name="tel" id="tel" pattern="[0-9]{10}" placeholder="Nhập 10 số bắt đầu từ số 0"></td>
+    </tr>
+
+    <tr>
+      <td><label for="nganh">Chuyên ngành:</label></td>
+      <td><input type="text" name="nganh" id="nganh" required></td>
+    </tr>
+
+    <tr>
+      <td><label for="yearStudy">Năm nhập học:</label></td>
+      <td><input type="number" name="yearStudy" id="yearStudy" required max="2025" min="2000" step="1"></td>
+    </tr>
+
+    <tr>
+      <td><label for="GPA">Điểm GPA:</label></td>
+      <td><input type="number" name="GPA" id="GPA" required min="0" max="4" step="0.01" placeholder="Thang điểm 4"></td>
+    </tr>
+
+    <tr>
+      <td><label for="add">Địa chỉ:</label></td>
+      <td><textarea name="add" id="add"></textarea></td>
+    </tr>
+
+    <tr>
+      <td><label for="class">Lớp học:</label></td>
+      <td>
+        <select name="class" id="class">
+          <option>Lớp 1</option>
+          <option>Lớp 2</option>
+          <option>Lớp 3</option>
+          <option>Lớp 4</option>
+          <option>Lớp 5</option>
+          <option>Lớp 6</option>
+          <option>Lớp 7</option>
+          <option>Lớp 8</option>
+          <option>Lớp 9</option>
+          <option>Lớp 10</option>
+          <option>Lớp 11</option>
+          <option>Lớp 12</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td><label for="dayReg">Ngày đăng ký học:</label></td>
+      <td><input type="datetime-local" name="dayReg" id="dayReg" required></td>
+    </tr>
+
+    <tr>
+      <td><input type="submit" value="Gửi thông tin"></td>
+    </tr>
+  </table>
+</form>
+
+</body>
+
+</html>
